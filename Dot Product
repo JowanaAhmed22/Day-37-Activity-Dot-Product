@@ -1,0 +1,29 @@
+"""
+Day 37 Activity: Dot Product
+
+Tasks:
+
+1) Compute dot product of two vectors
+2) Compute cosine similarity
+3) Interpret results
+"""
+
+import numpy as np
+
+# Provided vectors
+a = np.array([1.0, 2.0, 3.0])
+b = np.array([0.5, 1.0, 1.5])
+
+# Compute dot product
+dot = np.dot(a, b)
+
+# Compute norms
+norm_a = np.linalg.norm(a)
+norm_b = np.linalg.norm(b)
+
+# Compute cosine similarity
+cos_sim = dot / (norm_a * norm_b)
+
+# Print results
+print("Dot product:", dot)
+print("Cosine similarity:", cos_sim)
